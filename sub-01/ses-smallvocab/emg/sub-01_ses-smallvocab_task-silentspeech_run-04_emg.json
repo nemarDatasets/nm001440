@@ -1,0 +1,33 @@
+{
+  "TaskName": "silentspeech",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 60.0,
+  "SamplingFrequency": 5000.0,
+  "SoftwareFilters": {
+    "Rereference": {
+      "Description": "Reference electrode 32 subtracted from all 31 EMG channels"
+    },
+    "ButterworthBandpass": {
+      "LowCutoffHz": 80.0,
+      "HighCutoffHz": 1000.0,
+      "FilterOrder": 3,
+      "Description": "Third-order Butterworth bandpass filter (80-1000 Hz) applied upstream prior to sentence segmentation"
+    }
+  },
+  "RecordingDuration": 900.0,
+  "RecordingType": "discontinuous",
+  "EMGReference": "electrode 32 on right earlobe (ground on left earlobe)",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "31 monopolar active surface electrodes with Supervisc gel across neck, chin, jaw, cheek, and lips, ground on left earlobe, reference (electrode 32) on right earlobe (Gowda & Miller, 2025, arXiv:2502.05762, Figure 2).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 31,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Silently articulated closed-vocabulary date and time expressions (weekday 2s, month 2s, date 2s, year 3s = 9s per sentence).",
+  "ManufacturersModelName": "actiCHamp Plus",
+  "InstitutionName": "University of California, Davis",
+  "HardwareFilters": "n/a"
+}

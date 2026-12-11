@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "Utterance segment onset relative to start of concatenated run",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Utterance articulation window duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Silent speech corpus condition",
+    "Levels": {
+      "silent_date_time": "Closed-vocabulary silently articulated date/time expression (SmallVocab, 9.0 s)",
+      "silent_sentence": "Large-vocabulary silently articulated English sentence (LargeVocab)"
+    }
+  },
+  "utterance_index": {
+    "Description": "Zero-based utterance index within the upstream corpus array"
+  },
+  "word_count": {
+    "Description": "Number of whitespace-delimited words in the prompted utterance"
+  },
+  "split": {
+    "Description": "Benchmark split reported in Gowda & Miller (2025/2026) notebooks (train, val, test)"
+  }
+}

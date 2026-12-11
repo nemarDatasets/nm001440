@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Converted preprocessed 5000 Hz 31-channel silent-speech facial/neck sEMG (SmallVocab 499 utterances + LargeVocab 10,970 sentences) from OSF https://osf.io/bgh7t/ (upstream title 'emg2speech', CC-BY-4.0) to 24-bit BDF BIDS-EMG format.

@@ -1,0 +1,8 @@
+{
+  "reference": {
+    "Description": "Reference electrode location"
+  },
+  "description": {
+    "Description": "Electrode anatomical placement"
+  }
+}
