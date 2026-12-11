@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Harshavardhana Gowda": {}
+  },
+  "title": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001440",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001440",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "14.44 GB (26 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Preprocessed 5000 Hz, 31-channel monopolar facial and neck surface electromyography (sEMG) recorded from a single healthy adult during strictly silent speech articulation. The dataset contains 25 continuous runs and 11,469 utterances (about 9.3 hours), split into a small closed-vocabulary date/time corpus and a large-vocabulary sentence corpus covering more than 6,500 unique words. It is a BIDS-EMG conversion of the OSF emg2speech project, which supports research on non-invasive electromyographic speech neuroprostheses.",
+  "methods_description": "sEMG was recorded with a Brain Vision actiCHamp Plus amplifier using Supervisc gel at 5000 Hz. Reference was right-earlobe electrode 32 and ground was left-earlobe. Upstream preprocessing re-referenced the signals, applied a 3rd-order Butterworth 80-1000 Hz bandpass filter, and segmented sentences at mouse-click boundaries. The arrays were then packaged into 24-bit BDF runs without further filtering or resampling.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "sEMG"
+    },
+    {
+      "term": "silent speech"
+    },
+    {
+      "term": "speech neuroprosthesis"
+    },
+    {
+      "term": "facial muscles"
+    },
+    {
+      "term": "BIDS-EMG"
+    },
+    {
+      "term": "speech"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "1eaab557cf235b636383c4c1f289cbbb3129a8be9697079ffc7f7957bd7d296f"
+}
