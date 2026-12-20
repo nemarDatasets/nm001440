@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "emg2speech",
-  "description": "This dataset provides preprocessed 5000 Hz, 31-channel monopolar facial and neck surface electromyography (sEMG) recorded from a single healthy adult during strictly silent speech articulation. It comprises 25 continuous runs and 11,469 utterances (about 9.26 hours) across a small closed-vocabulary session (date/time sentences) and a large-vocabulary session (over 6,500 unique words). The data support research on non-invasive EMG-based speech neuroprostheses and silent-speech decoding.",
-  "methods_description": "Recordings used a Brain Vision actiCHamp Plus amplifier with Supervisc gel, a right-earlobe reference electrode and a left-earlobe ground. Upstream preprocessing subtracted the reference, applied a 3rd-order Butterworth 80-1000 Hz bandpass filter at 5000 Hz, and segmented sentences at mouse-click boundaries. The preprocessed arrays were then packaged into 24-bit BDF BIDS-EMG runs without further filtering or resampling.",
+  "title": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
+  "description": "This dataset provides preprocessed 5000 Hz, 31-channel monopolar facial and neck surface electromyography (sEMG) recorded from a single healthy adult during strictly silent speech articulation. It comprises 25 continuous 24-bit BDF runs (about 9.3 hours, 11,469 utterances) across a small closed-vocabulary session of date/time utterances and a large-vocabulary session of sentences covering more than 6,500 unique words. The data are converted to BIDS-EMG from the OSF emg2speech project to support research on non-invasive electromyographic speech neuroprostheses.",
+  "methods_description": "sEMG was recorded with a Brain Vision actiCHamp Plus amplifier using Supervisc gel, a right-earlobe reference electrode (32), and a left-earlobe ground. Upstream preprocessing subtracted the reference, applied a 3rd-order Butterworth 80-1000 Hz bandpass filter at 5000 Hz, and segmented sentences at mouse-click boundaries. Conversion packaged the preprocessed arrays into 24-bit BDF runs without additional filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,7 +15,7 @@
       "subject_scheme": "MeSH"
     },
     {
-      "term": "EMG"
+      "term": "sEMG"
     },
     {
       "term": "silent speech"
@@ -24,13 +24,13 @@
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "facial sEMG"
+      "term": "facial muscles"
     },
     {
-      "term": "speech decoding"
+      "term": "BIDS-EMG"
     },
     {
-      "term": "surface electromyography"
+      "term": "speech"
     },
     {
       "term": "brain-computer interface"
@@ -64,5 +64,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8c830c44fce4372cf30cf16ec2a04bf872a0ad83402729f12c96269230e728fd"
+  "source_hash": "00b413c4f97256a05e808adee9d5211ad0f4e504cb1aedd46906095bc3b3dd1f"
 }
