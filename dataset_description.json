@@ -1,7 +1,7 @@
 {
   "Name": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
