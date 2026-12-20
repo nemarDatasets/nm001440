@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
-  "description": "This dataset provides preprocessed 5000 Hz, 31-channel monopolar facial and neck surface electromyography (sEMG) recorded from a single healthy adult during strictly silent speech articulation. It comprises 25 continuous 24-bit BDF runs (about 9.3 hours, 11,469 utterances) across a small closed-vocabulary session of date/time utterances and a large-vocabulary session of sentences covering more than 6,500 unique words. The data are converted to BIDS-EMG from the OSF emg2speech project to support research on non-invasive electromyographic speech neuroprostheses.",
-  "methods_description": "sEMG was recorded with a Brain Vision actiCHamp Plus amplifier using Supervisc gel, a right-earlobe reference electrode (32), and a left-earlobe ground. Upstream preprocessing subtracted the reference, applied a 3rd-order Butterworth 80-1000 Hz bandpass filter at 5000 Hz, and segmented sentences at mouse-click boundaries. Conversion packaged the preprocessed arrays into 24-bit BDF runs without additional filtering or resampling.",
+  "description": "A preprocessed derivative subset of the emg2speech corpus containing 31-channel facial and neck surface electromyography (sEMG) recorded at 5000 Hz during strictly silent speech articulation. It comprises about 9.26 hours of data from one healthy adult across a small closed-vocabulary session (499 utterances) and a large-vocabulary session (10,970 sentences), converted to BIDS-EMG with BDF recordings and event annotations. The data support research on non-invasive electromyographic speech neuroprostheses.",
+  "methods_description": "sEMG was recorded with a Brain Vision actiCHamp Plus amplifier using Supervisc gel, 31 monopolar facial and neck channels, a right-earlobe reference (electrode 32) and a left-earlobe ground. Upstream preprocessing subtracted the reference, applied a 3rd-order Butterworth 80-1000 Hz bandpass filter at 5000 Hz, and segmented sentences at mouse-click boundaries. The arrays were then packaged into 24-bit BDF runs without additional filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,7 +15,16 @@
       "subject_scheme": "MeSH"
     },
     {
-      "term": "sEMG"
+      "term": "Speech",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Facial Muscles",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Neck Muscles",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "silent speech"
@@ -24,16 +33,10 @@
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "facial muscles"
+      "term": "sEMG"
     },
     {
       "term": "BIDS-EMG"
-    },
-    {
-      "term": "speech"
-    },
-    {
-      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -64,5 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "00b413c4f97256a05e808adee9d5211ad0f4e504cb1aedd46906095bc3b3dd1f"
+  "source_hash": "62db819c44b9998567904137d5ef2f22a9ba20abb49225892a33df799a871e0e"
 }
