@@ -1,4 +1,4 @@
-# emg2speech
+# emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset
 
 ## Overview
 
