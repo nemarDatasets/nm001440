@@ -1,7 +1,7 @@
 {
-  "Name": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
+  "Name": "emg2speech (Gowda 2025) (osf:bgh7t)",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [

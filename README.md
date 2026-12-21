@@ -1,8 +1,8 @@
-# emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset
+# emg2speech (Gowda 2025) (osf:bgh7t)
 
 ## Overview
 
-This derivative dataset contains preprocessed 5000 Hz, 31-channel monopolar facial and neck surface electromyography (sEMG; Brain Vision actiCHamp Plus, Supervisc gel, right-earlobe reference electrode 32, left-earlobe ground) recorded during strictly silent speech articulation. It contains 1 subject (`sub-01`), 2 sessions (`ses-smallvocab` and `ses-largevocab`), 25 continuous 24-bit BDF recordings, 31 channels per recording, a 5000 Hz sampling frequency, and 9.2644 hours of recording time.
+This derivative dataset is a Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset from 1 subject (`sub-01`) across 2 sessions (`ses-smallvocab` and `ses-largevocab`), with 25 continuous 24-bit `.bdf` recordings, 31 EMG channels at `5000 Hz`, and 9.2644 hours of recording time. It is distributed under `CC-BY-4.0` and was collected under UC Davis IRB `2078695-1`.
 
 The dataset has one single healthy adult participant, represented only as the de-identified identifier `sub-01`. It comes from the public OSF project `emg2speech` (`https://osf.io/bgh7t/`, version `2025-07-29`, `CC-BY-4.0`; Gowda & Miller, `arXiv:2502.05762` / Findings of ACL 2026).
 

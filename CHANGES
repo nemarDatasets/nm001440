@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+  - Aligned `Name`/H1 with the upstream OSF title `emg2speech` (Gowda 2025, osf:bgh7t).
+
 1.0.2	2026-12-21
   - Cleaned internal converter and scheduler labels from publication metadata and neuralreport artifacts.
 

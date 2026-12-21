@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset`.
+Automated signal quality and feasibility summary for `emg2speech (Gowda 2025) (osf:bgh7t)`.
 
 - **QC Status**: PASSED
 - **Modality**: EMG
