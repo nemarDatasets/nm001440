@@ -1,7 +1,7 @@
 {
   "Name": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -25,7 +25,7 @@
       "Description": "5000 Hz 31-channel monopolar sEMG re-referenced to right-earlobe electrode 32, bandpass filtered (3rd-order Butterworth, 80-1000 Hz), and segmented into sentence trials."
     },
     {
-      "Name": "nemar-digestion-framework BIDS-EMG converter",
+      "Name": "NEMAR BIDS-EMG converter",
       "Description": "Converted SmallVocab (499 trials) and LargeVocab (10,970 sentences) silent-speech sEMG arrays into 24-bit BDF BIDS-EMG recordings with events.tsv."
     }
   ],

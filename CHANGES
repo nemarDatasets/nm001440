@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Cleaned internal converter and scheduler labels from publication metadata and neuralreport artifacts.
+
 1.0.1	2026-12-20
   - Added the official NEMAR CC-BY-4.0 LICENSE and clarified whole-repository counts, layout, and identifier-screening results in README.md.
 

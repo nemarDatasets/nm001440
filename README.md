@@ -18,17 +18,27 @@ Automated BDF identifier screening reached `annotations-budget` / `edf-headers-u
 
 ## Directory layout
 
-Only the following files and directories are present in the curated repository layout:
+The curated repository layout is:
 
 ```text
 LICENSE
 README.md
 CHANGES
+.bidsignore
+.gitattributes
+.gitignore
 dataset_description.json
 participants.tsv
 participants.json
 channels.json
 events.json
+.github/
+└── workflows/
+    ├── bids-validation.yml
+    ├── pr-merge.yml
+    └── version-check.yml
+.nemar/
+└── metadata.json
 derivatives/
 └── neuralreport/
     ├── README.md
