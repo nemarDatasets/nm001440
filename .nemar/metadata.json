@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
-  "description": "A preprocessed derivative subset of the emg2speech corpus containing 31-channel facial and neck surface electromyography (sEMG) recorded at 5000 Hz during strictly silent speech articulation. It comprises one healthy adult participant across two sessions, a closed-vocabulary set of 499 date/time utterances and a large-vocabulary set of 10,970 sentences, totaling about 9.26 hours. Data are packaged as BIDS-EMG 24-bit BDF recordings with sentence-level event annotations to support research on non-invasive electromyographic speech neuroprostheses.",
-  "methods_description": "sEMG was recorded with a Brain Vision actiCHamp Plus amplifier using 31 monopolar facial and neck electrodes with Supervisc gel, a right-earlobe reference (electrode 32), and a left-earlobe ground, sampled at 5000 Hz during silent articulation. Upstream preprocessing subtracted the reference electrode, applied a 3rd-order Butterworth 80-1000 Hz bandpass filter, and segmented sentences at mouse-click boundaries. Conversion packaged the arrays into BDF runs without additional filtering or resampling.",
+  "title": "emg2speech (Gowda 2025) (osf:bgh7t)",
+  "description": "A preprocessed derivative dataset of 31-channel facial and neck silent-speech surface electromyography (sEMG) from a single healthy adult, recorded at 5000 Hz across two sessions. It comprises a closed-vocabulary corpus of 499 date/time utterances and a large-vocabulary corpus of 10,970 sentences, totaling about 9.26 hours in 25 BDF recordings. The data support research on non-invasive EMG-based speech neuroprostheses and silent-speech decoding.",
+  "methods_description": "Silent-speech sEMG was recorded with an actiCHamp Plus system from 31 monopolar channels at 5000 Hz, re-referenced to a right-earlobe electrode (32), bandpass filtered (3rd-order Butterworth, 80-1000 Hz), and segmented into sentence trials at mouse-click boundaries. The preprocessed arrays were converted to 24-bit BDF BIDS-EMG recordings with events files, without additional filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,19 +15,15 @@
       "subject_scheme": "MeSH"
     },
     {
-      "term": "Neural Prostheses",
-      "subject_scheme": "MeSH"
-    },
-    {
       "term": "Speech",
       "subject_scheme": "MeSH"
     },
     {
-      "term": "Facial Muscles",
+      "term": "Neural Prostheses",
       "subject_scheme": "MeSH"
     },
     {
-      "term": "sEMG"
+      "term": "EMG"
     },
     {
       "term": "silent speech"
@@ -36,10 +32,10 @@
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "facial and neck muscles"
+      "term": "speech decoding"
     },
     {
-      "term": "BIDS-EMG"
+      "term": "facial and neck sEMG"
     }
   ],
   "related_identifiers": [
@@ -70,5 +66,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "37b8377bd8427f7a387d7816980246a06b52958ce45b8b1fe8acfba876207f00"
+  "source_hash": "43b3da898388f589d9b3f2269a5c1e98a156157f06e1e1d1a8b56be43b383e1b"
 }
