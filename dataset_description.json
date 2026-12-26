@@ -1,5 +1,5 @@
 {
-  "Name": "emg2speech",
+  "Name": "emg2speech: Non-invasive electromyographic speech neuroprosthesis",
   "BIDSVersion": "1.10.0",
   "Version": "1.0.4",
   "DatasetType": "derivative",
