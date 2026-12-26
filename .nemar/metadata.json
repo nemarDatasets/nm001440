@@ -1,26 +1,21 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "emg2speech (Gowda 2025) (osf:bgh7t)",
-  "description": "A preprocessed derivative dataset of 31-channel facial and neck silent-speech surface electromyography (sEMG) from a single healthy adult, recorded at 5000 Hz across two sessions. It comprises a closed-vocabulary corpus of 499 date/time utterances and a large-vocabulary corpus of 10,970 sentences, totaling about 9.26 hours in 25 BDF recordings. The data support research on non-invasive EMG-based speech neuroprostheses and silent-speech decoding.",
-  "methods_description": "Silent-speech sEMG was recorded with an actiCHamp Plus system from 31 monopolar channels at 5000 Hz, re-referenced to a right-earlobe electrode (32), bandpass filtered (3rd-order Butterworth, 80-1000 Hz), and segmented into sentence trials at mouse-click boundaries. The preprocessed arrays were converted to 24-bit BDF BIDS-EMG recordings with events files, without additional filtering or resampling.",
+  "pipeline_stage": "validated",
+  "title": "emg2speech (Gowda et al., 2025)",
+  "description": "A BIDS-EMG derivative of preprocessed facial and neck surface electromyography from one participant silently articulating dates and sentences. It contains the SmallVocab (499 trials) and LargeVocab (10,970 sentences) corpora, with train/validation/test splits provided in event tables. The data support research on non-invasive EMG-based speech neuroprostheses and silent speech decoding.",
+  "methods_description": "31 monopolar sEMG channels were recorded at 5000 Hz with an actiCHamp Plus amplifier. The left earlobe served as ground and the right earlobe (electrode 32) as reference. Signals were bandpass filtered (3rd-order Butterworth, 80-1000 Hz) and segmented into sentence trials. They were then converted to 24-bit BDF files with events.tsv tables without further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
-    "Harshavardhana Gowda": {}
+    "Harshavardhana Gowda": {
+      "orcid": "0009-0009-0552-7737"
+    }
   },
   "keywords": [
     {
       "term": "Electromyography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Speech",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Neural Prostheses",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
       "term": "EMG"
@@ -32,10 +27,10 @@
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "speech decoding"
+      "term": "surface EMG"
     },
     {
-      "term": "facial and neck sEMG"
+      "term": "BIDS-EMG"
     }
   ],
   "related_identifiers": [
@@ -48,6 +43,11 @@
       "identifier": "https://nemar.org/dataset/nm001440",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/osf.io/bgh7t",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -66,5 +66,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "43b3da898388f589d9b3f2269a5c1e98a156157f06e1e1d1a8b56be43b383e1b"
+  "source_hash": "a96d21b490f9d4e707872477b6b84e782b8da8bfd6b5a1b98853a50c29472e26"
 }
