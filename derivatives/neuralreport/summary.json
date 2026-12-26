@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T14:20:31+00:00",
   "dataset_id": "bids",
-  "dataset_title": "emg2speech: Non-invasive electromyographic speech neuroprosthesis",
+  "dataset_title": "emg2speech (Gowda et al., 2025)",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
   "tier": "light",

@@ -1,16 +1,25 @@
-# emg2speech: Non-invasive electromyographic speech neuroprosthesis
+# emg2speech (Gowda et al., 2025)
 
 This derivative contains preprocessed facial and neck surface EMG recorded while a participant silently articulated dates and sentences. It covers the SmallVocab and LargeVocab arrays only. The four NATO-word participant folders, both audio directories, three checkpoint directories and the emg2qwerty directory are excluded.
 
 ## Source
 
-Harshavardhana Gowda, *emg2speech*, OSF, https://osf.io/bgh7t (DOI [10.17605/osf.io/bgh7t](https://doi.org/10.17605/osf.io/bgh7t)). The source version is the 2025-07-29 snapshot of the Box files. The DOI identifies the OSF project, not a dated snapshot. OSF lists Harshavardhana Gowda as the only contributor, so Gowda is the only dataset author here. The associated paper is by Gowda and Miller. The data are distributed under CC-BY-4.0 (see LICENSE).
+Harshavardhana Gowda, *emg2speech*, OSF, https://osf.io/bgh7t (DOI [10.17605/osf.io/bgh7t](https://doi.org/10.17605/osf.io/bgh7t)). OSF lists Harshavardhana Gowda as the only contributor, so Gowda is the only dataset author here. The author-year in the title refers to the associated 2025 paper by Gowda and Miller. The data are distributed under CC-BY-4.0 (see LICENSE).
+
+The DOI identifies the OSF project, which has no registered release or file checksums. The files are held in the project's Box storage, so this table identifies the converted versions by size and by the modification time that OSF reports (checked 2026-12-26):
+
+| File | Bytes | Last modified (UTC) |
+| --- | ---: | --- |
+| `dataSmallVocab.npy` | 5,568,840,128 | 2025-07-29 22:30:24 |
+| `labelsSmallVocab.npy` | 400,128 | 2025-07-29 22:14:06 |
+| `dataLargeVocab.pkl` | 35,774,917,094 | 2025-07-29 23:14:24 |
+| `labelsLargeVocab.pkl` | 392,503 | 2025-07-29 22:13:58 |
 
 The [authors' repository](https://github.com/HarshavardhanaTG/emg2speech) lists the source files. Gowda and Miller describe the protocol in [Non-invasive electromyographic speech neuroprosthesis: a geometric perspective](https://arxiv.org/abs/2502.05762), sections 4.1, 5 and C.1.
 
 ## Sessions and events
 
-The two session labels identify corpora. The paper reports a single participant for each corpus but does not say whether it was the same person. Both corpora are filed under `sub-01`, so do not treat the shared label as confirmed identity. The task label `silentspeech` means articulation without audible speech. Run numbers follow successive blocks of trials in each source array. The 25 BDF files concatenate discontinuous trials. Each has an EMG sidecar, a channel table and an event table.
+The two session labels identify corpora. Both use `sub-01` because the paper says the study "is demonstrated on a single healthy participant" and reports several individuals only for the NATO-word data, which are not included here. The paper describes one participant for each corpus but does not explicitly link the two, so analyses that depend on a shared identity should treat the sessions separately. The task label `silentspeech` means articulation without audible speech. Run numbers follow successive blocks of trials in each source array. The 25 BDF files concatenate discontinuous trials. Each has an EMG sidecar, a channel table and an event table.
 
 | Session | Source data and labels | Runs | Trials | Train / validation / test |
 | --- | --- | ---: | ---: | ---: |
@@ -25,7 +34,7 @@ The 11,469 rows in the event tables give run-relative timing, condition, corpus 
 
 The researchers recorded 31 monopolar EMG channels at 5000 Hz with an actiCHamp Plus amplifier. They used the left earlobe for ground, subtracted the right-earlobe reference (electrode 32) and applied a third-order Butterworth bandpass filter from 80 to 1000 Hz. The source arrays are not z-normalized. The authors' notebooks apply per-channel, per-trial z-normalization after loading them, and the signals here keep different amplitudes across channels.
 
-The source does not state the amplitude unit. The conversion treated the values as microvolts and stored the segments in 24-bit BDF at 5000 Hz without further filtering or resampling. The files span 33,352 seconds (9.2644 hours) including run-end padding. The quality report is in `derivatives/neuralreport/report.html`.
+The source does not state the amplitude unit, so the channel tables give `units` as `n/a`. The numeric values were stored in 24-bit BDF at 5000 Hz without rescaling to a physical unit, filtering or resampling. The BDF headers contain the text `uV`, which the converter wrote and the source does not confirm. Software such as MNE-Python reads that text and multiplies the values by 1e-6. Treat amplitudes as relative. The files span 33,352 seconds (9.2644 hours) including run-end padding. The quality report is in `derivatives/neuralreport/report.html`.
 
 ## Ethics
 

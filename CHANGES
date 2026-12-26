@@ -1,3 +1,9 @@
+1.0.6	2026-12-26
+  - Restored the title to the OSF title `emg2speech` with the author and year of the associated paper.
+  - Set `units` to `n/a` in all 25 channel tables because the source does not state the amplitude unit, and explained the `uV` text in the BDF headers in README.md and channels.json.
+  - Listed the size and modification time of the four converted source files in README.md.
+  - Explained in README.md and participants.json why both corpora use the label `sub-01` and what the paper leaves unstated.
+
 1.0.5	2026-12-26
   - Expanded the title to describe the recordings while keeping the OSF title `emg2speech` first.
   - Stated in README.md that the source arrays are not z-normalized, that the source gives no amplitude unit, how the 499 SmallVocab trials are paired with labels, and that the paper does not confirm one person recorded both corpora.

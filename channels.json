@@ -1,4 +1,7 @@
 {
+  "units": {
+    "Description": "Physical unit of the signal. It is n/a because the source files and paper do not state the amplitude unit. The uV text in the BDF headers was written by the converter and is not a confirmed calibration."
+  },
   "reference": {
     "Description": "Reference electrode location"
   },

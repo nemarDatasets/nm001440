@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Pseudonymous participant label. Both vocabulary sessions use sub-01; the paper does not state whether the same person recorded both."
+    "Description": "Pseudonymous participant label. Both vocabulary sessions use sub-01 because Gowda and Miller describe a single healthy participant and report several individuals only for the NATO-word data, which are not included. The paper does not explicitly link the two sessions."
   },
   "species": {
     "Description": "Binomial species name of participant"
