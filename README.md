@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001440-blue)](https://doi.org/10.82901/nemar.nm001440)
+
 # emg2speech (Gowda et al., 2025)
 
 This derivative contains preprocessed facial and neck surface EMG recorded while a participant silently articulated dates and sentences. It covers the SmallVocab and LargeVocab arrays only. The four NATO-word participant folders, both audio directories, three checkpoint directories and the emg2qwerty directory are excluded.
