@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T14:20:31+00:00",
   "dataset_id": "bids",
-  "dataset_title": "emg2speech: Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset",
+  "dataset_title": "emg2speech: Non-invasive electromyographic speech neuroprosthesis",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
   "tier": "light",

@@ -1,7 +1,7 @@
 {
   "Name": "emg2speech: Non-invasive electromyographic speech neuroprosthesis",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [

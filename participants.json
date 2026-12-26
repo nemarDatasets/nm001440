@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Pseudonymous participant label shared across the two vocabulary sessions."
+    "Description": "Pseudonymous participant label. Both vocabulary sessions use sub-01; the paper does not state whether the same person recorded both."
   },
   "species": {
     "Description": "Binomial species name of participant"

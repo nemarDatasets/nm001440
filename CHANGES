@@ -1,3 +1,8 @@
+1.0.5	2026-12-26
+  - Expanded the title to describe the recordings while keeping the OSF title `emg2speech` first.
+  - Stated in README.md that the source arrays are not z-normalized, that the source gives no amplitude unit, how the 499 SmallVocab trials are paired with labels, and that the paper does not confirm one person recorded both corpora.
+  - Clarified that the OSF DOI identifies the project rather than the 2025-07-29 file snapshot, and why the dataset has one author.
+
 1.0.4	2026-12-26
   - Added the OSF DOI for the 2025-07-29 snapshot, documented trial counts and omitted material, and clarified event definitions, participant labels, ground and reference.
 
