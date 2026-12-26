@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Pseudonymous participant label shared across the two vocabulary sessions."
+  },
   "species": {
     "Description": "Binomial species name of participant"
   }

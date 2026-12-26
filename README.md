@@ -1,63 +1,34 @@
-# emg2speech (Gowda 2025) (osf:bgh7t)
+# emg2speech (Gowda et al., 2025)
 
-## Overview
+This derivative contains preprocessed facial and neck surface EMG from one participant silently articulating dates and sentences. It covers the SmallVocab and LargeVocab arrays only. The four NATO-word participant folders, both audio directories, three checkpoint directories and the emg2qwerty directory are excluded.
 
-This derivative dataset is a Preprocessed 31-Channel Facial and Neck Silent-Speech sEMG Subset from 1 subject (`sub-01`) across 2 sessions (`ses-smallvocab` and `ses-largevocab`), with 25 continuous 24-bit `.bdf` recordings, 31 EMG channels at `5000 Hz`, and 9.2644 hours of recording time. It is distributed under `CC-BY-4.0` and was collected under UC Davis IRB `2078695-1`.
+## Source
 
-The dataset has one single healthy adult participant, represented only as the de-identified identifier `sub-01`. It comes from the public OSF project `emg2speech` (`https://osf.io/bgh7t/`, version `2025-07-29`, `CC-BY-4.0`; Gowda & Miller, `arXiv:2502.05762` / Findings of ACL 2026).
+Harshavardhana Gowda, *emg2speech*, OSF, https://osf.io/bgh7t/ (DOI [10.17605/osf.io/bgh7t](https://doi.org/10.17605/osf.io/bgh7t)). The source version is the 2025-07-29 snapshot of the Box files. The DOI identifies the project. The data are distributed under CC-BY-4.0 (see LICENSE).
 
-## Scope, Preprocessing, and Omissions
+The [authors' repository](https://github.com/HarshavardhanaTG/emg2speech) lists the source files. Gowda and Miller describe the protocol in [Non-invasive electromyographic speech neuroprosthesis: a geometric perspective](https://arxiv.org/abs/2502.05762), sections 4.1, 5 and C.1.
 
-- **Converted**: Both silent-speech sEMG corpora uploaded to OSF `bgh7t`: `dataSmallVocab.npy` + `labelsSmallVocab.npy` (499 closed-vocabulary 9 s date/time utterances in `ses-smallvocab`, 5 runs) and `dataLargeVocab.pkl` + `labelsLargeVocab.pkl` (10,970 large-vocabulary sentences in `ses-largevocab`, 20 runs).
-- **Omitted**: Synthesized/reference `.wav` audio directories (`/Audio/`, `/audioFIles/`), pretrained model checkpoints (`/ckptsLargeVocb/`, `/ckptsSmallVocab/`, `/ckptsNatoWords/`), and `/emg2qwerty/` checkpoints are omitted; this repository contains no audio or non-sEMG model artifacts.
-- **Upstream preprocessing vs. conversion**: Upstream authors subtracted reference electrode 32, applied a 3rd-order Butterworth `80–1000 Hz` bandpass filter at `5000 Hz`, and segmented sentences at mouse-click boundaries. Conversion packaged the preprocessed `uV` arrays into 24-bit BDF runs without additional filtering or resampling.
+## Sessions and events
 
-## Identifier screening
+The two session labels identify corpora. The task label `silentspeech` means articulation without audible speech. Run numbers follow successive blocks of trials in each source array. The 25 BDF files concatenate discontinuous trials. Each has an EMG sidecar, a channel table and an event table.
 
-Automated BDF identifier screening reached `annotations-budget` / `edf-headers-unread` on all 25 BDF recordings because they contain 11,469 sentence/utterance prompt annotations from the public OSF `bgh7t` corpus (`SmallVocab` + `LargeVocab` stimulus prompts). These prompts carry no participant names, dates, or personal identifiers. The only participant is the single healthy adult represented by the de-identified identifier `sub-01`.
+| Session | Source data and labels | Runs | Trials | Train / validation / test |
+| --- | --- | ---: | ---: | ---: |
+| `ses-smallvocab` | `dataSmallVocab.npy`, `labelsSmallVocab.npy` | 5 | 499 | 370 / 30 / 99 |
+| `ses-largevocab` | `dataLargeVocab.pkl`, `labelsLargeVocab.pkl` | 20 | 10,970 | 8,000 / 1,000 / 1,970 |
 
-## Directory layout
+The paper describes 500 SmallVocab trials. The signal array contains 499, so the conversion pairs these with the first 499 labels. Each `silent_date_time` trial spans nine seconds for weekday, month, day and year. Each `silent_sentence` trial covers one variable-length English sentence.
 
-The curated repository layout is:
+The 11,469 rows in the event tables give run-relative timing, condition, corpus index, word count and split. The tables omit prompt text. For trial analysis, use the event durations because LargeVocab files extend to the next whole second after the last trial.
 
-```text
-LICENSE
-README.md
-CHANGES
-.bidsignore
-.gitattributes
-.gitignore
-dataset_description.json
-participants.tsv
-participants.json
-channels.json
-events.json
-.github/
-└── workflows/
-    ├── bids-validation.yml
-    ├── pr-merge.yml
-    └── version-check.yml
-.nemar/
-└── metadata.json
-derivatives/
-└── neuralreport/
-    ├── README.md
-    ├── dataset_description.json
-    ├── report.html
-    └── summary.json
-sub-01/
-├── ses-smallvocab/
-│   └── emg/        (5 recordings; each has .bdf, _emg.json, _channels.tsv, and _events.tsv)
-└── ses-largevocab/
-    └── emg/        (20 recordings; each has .bdf, _emg.json, _channels.tsv, and _events.tsv)
-```
+## Acquisition and conversion
 
-## Ethics and Source Attribution
+The researchers recorded 31 monopolar EMG channels at 5000 Hz with an actiCHamp Plus amplifier. They used the left earlobe for ground, subtracted the right-earlobe reference (electrode 32) and applied a third-order Butterworth bandpass filter from 80 to 1000 Hz. The paper also describes per-channel normalization for model input.
 
-- **Ethics**: Research was conducted in accordance with the principles embodied in the Declaration of Helsinki and in accordance with the University of California, Davis Institutional Review Board (IRB) Administration protocol 2078695-1. All participants provided written informed consent. All participants also provided consent for publication of deidentified data.
-- **Upstream dataset**: https://osf.io/bgh7t/ (upstream title `emg2speech`, contributor Harshavardhana Gowda, `CC-BY-4.0`)
-- **Companion paper**: https://arxiv.org/abs/2502.05762 (Harshavardhana T. Gowda & Lee M. Miller)
+The conversion treated the array amplitudes as microvolts and stored the segments in 24-bit BDF at 5000 Hz without further filtering or resampling. The files span 33,352 seconds (9.2644 hours) including run-end padding. The quality report is in `derivatives/neuralreport/report.html`.
 
-## Derivatives
+## Ethics
 
-`derivatives/neuralreport/` contains the automated quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, and `README.md`). The report is self-contained with no external image assets.
+Gowda and Miller state in section 8 of the paper:
+
+> Research was conducted in accordance with the principles embodied in the Declaration of Helsinki and in accordance with the University of California, Davis Institutional Review Board (IRB) Administration protocol 2078695-1. All participants provided written informed consent. All participants also provided consent for publication of deidentified data.

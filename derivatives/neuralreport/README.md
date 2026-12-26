@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `emg2speech (Gowda 2025) (osf:bgh7t)`.
+Automated signal quality and feasibility summary for `emg2speech (Gowda et al., 2025)`.
 
 - **QC Status**: PASSED
 - **Modality**: EMG

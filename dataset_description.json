@@ -1,13 +1,13 @@
 {
-  "Name": "emg2speech (Gowda 2025) (osf:bgh7t)",
+  "Name": "emg2speech (Gowda et al., 2025)",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Harshavardhana Gowda"
   ],
-  "HowToAcknowledge": "Please cite Harshavardhana T. Gowda and Lee M. Miller (2025/2026), 'Non-invasive electromyographic speech neuroprosthesis: a geometric perspective', arXiv:2502.05762 / Findings of ACL 2026, and OSF repository https://osf.io/bgh7t/.",
+  "HowToAcknowledge": "Cite Harshavardhana Gowda, emg2speech, OSF, 2025-07-29, https://doi.org/10.17605/osf.io/bgh7t, and Gowda & Miller, Non-invasive electromyographic speech neuroprosthesis: a geometric perspective, https://arxiv.org/abs/2502.05762.",
   "ReferencesAndLinks": [
     "https://arxiv.org/abs/2502.05762",
     "https://openreview.net/forum?id=hHEMyFejP8",
@@ -16,7 +16,8 @@
   "SourceDatasets": [
     {
       "URL": "https://osf.io/bgh7t/",
-      "Version": "2025-07-29"
+      "Version": "2025-07-29",
+      "DOI": "10.17605/osf.io/bgh7t"
     }
   ],
   "GeneratedBy": [

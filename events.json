@@ -4,7 +4,7 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Utterance articulation window duration",
+    "Description": "Length of the stored trial segment",
     "Units": "s"
   },
   "trial_type": {
@@ -18,9 +18,9 @@
     "Description": "Zero-based utterance index within the upstream corpus array"
   },
   "word_count": {
-    "Description": "Number of whitespace-delimited words in the prompted utterance"
+    "Description": "Number of words counted from the source label. SmallVocab also counts hyphen-separated parts separately."
   },
   "split": {
-    "Description": "Benchmark split reported in Gowda & Miller (2025/2026) notebooks (train, val, test)"
+    "Description": "Partition assigned by corpus index using the training and validation counts in sections 5 and C.1 of Gowda and Miller. The remaining trials form the test set."
   }
 }
