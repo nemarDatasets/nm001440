@@ -1,4 +1,4 @@
-# emg2speech (Gowda et al., 2025)
+# emg2speech
 
 This derivative contains preprocessed facial and neck surface EMG from one participant silently articulating dates and sentences. It covers the SmallVocab and LargeVocab arrays only. The four NATO-word participant folders, both audio directories, three checkpoint directories and the emg2qwerty directory are excluded.
 
