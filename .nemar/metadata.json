@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "emg2speech",
-  "description": "A BIDS-EMG derivative of preprocessed facial and neck surface electromyography (sEMG) from one participant silently articulating dates and sentences. It includes the SmallVocab (499 trials) and LargeVocab (10,970 sentences) corpora, recorded with 31 monopolar channels at 5000 Hz. The data support research on non-invasive electromyographic speech neuroprostheses and silent-speech decoding.",
-  "methods_description": "31 monopolar sEMG channels were recorded at 5000 Hz with an actiCHamp Plus amplifier. The left earlobe served as ground and the right earlobe (electrode 32) as reference. Signals were bandpass filtered (3rd-order Butterworth, 80-1000 Hz), segmented into sentence trials, and stored as 24-bit BDF files with events.tsv tables giving timing, condition, word count and train/validation/test split.",
+  "pipeline_stage": "enriched",
+  "title": "emg2speech: Non-invasive electromyographic speech neuroprosthesis",
+  "description": "This derivative dataset provides preprocessed facial and neck surface electromyography (sEMG) from one participant silently articulating dates and sentences. It covers two corpora, SmallVocab (499 trials) and LargeVocab (10,970 sentences), converted to BIDS-EMG with 24-bit BDF recordings and event tables. It supports research on non-invasive EMG-based speech neuroprostheses.",
+  "methods_description": "31 monopolar sEMG channels were recorded at 5000 Hz with an actiCHamp Plus amplifier, using a left earlobe ground and a right earlobe reference (electrode 32). Signals were bandpass filtered (3rd-order Butterworth, 80-1000 Hz) and segmented into sentence trials. They were then converted to 24-bit BDF without further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,7 +17,7 @@
       "subject_scheme": "MeSH"
     },
     {
-      "term": "surface EMG"
+      "term": "sEMG"
     },
     {
       "term": "silent speech"
@@ -26,16 +26,16 @@
       "term": "speech neuroprosthesis"
     },
     {
-      "term": "BIDS-EMG"
+      "term": "brain-computer interface"
     },
     {
-      "term": "speech decoding"
+      "term": "BIDS-EMG"
     },
     {
       "term": "facial EMG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "speech decoding"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "99ebf9eb38b8918e72f8448fdd504b06199cb100e2f24bc2a35043dc55113226"
+  "source_hash": "d32f5a4b77cddfce107ac1047ca6e7cd8799d82fd0d54c44998c88fa91f1a29a"
 }
